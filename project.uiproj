@@ -1,0 +1,6 @@
+{
+  "Name": "BlankProcess",
+  "ProjectType": "Process",
+  "Description": "Loop In FlowChart",
+  "MainFile": "Main.xaml"
+}
